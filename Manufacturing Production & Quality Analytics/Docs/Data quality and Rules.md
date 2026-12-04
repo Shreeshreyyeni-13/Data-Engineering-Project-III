@@ -1,5 +1,5 @@
 
-# Data Quality Rules – Manufacturing Analytics
+# Data Quality Rules – Manufacturing Production and Quality Analytics
 
 ## 1. General Data Quality Rules
 
