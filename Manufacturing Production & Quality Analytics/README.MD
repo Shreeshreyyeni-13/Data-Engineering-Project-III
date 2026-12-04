@@ -1,0 +1,2 @@
+A manufacturing company operates multiple factories and production lines. It collects information about machines, production activities, quality inspections, and machine downtime in four separate CSV files.
+This project builds an automated data pipeline to ingest these files, clean and validate the records, generate manufacturing analytics, orchestrate processing, and deliver the results through a dashboard.
